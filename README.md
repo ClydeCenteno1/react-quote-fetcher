@@ -1,16 +1,47 @@
-# React + Vite
+# React Quote Fetcher
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React app that fetches random inspirational quotes from a public API and displays them, with proper loading and error handling.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Fetches a random quote on page load
+- "Get New Quote" button to fetch again on demand
+- Loading state with a spinner while the request is in progress
+- Error handling for failed requests or bad responses
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React (Hooks: `useState`, `useEffect`)
+- Fetch API for HTTP requests
+- [Inspo Quotes API](https://inspo-quotes-api.herokuapp.com/quotes/random)
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js installed on your machine
+
+### Installation
+
+```bash
+git clone https://github.com/ClydeCenteno1/react-quote-fetcher.git
+cd react-quote-fetcher
+npm install
+npm start
+```
+
+The app will run locally at `http://localhost:3000`.
+
+## What I Learned
+
+This project was built to practice core React concepts:
+
+- Managing component state with `useState`
+- Running side effects on mount with `useEffect`
+- Handling asynchronous API calls with `async`/`await`
+- Proper error handling with `try`/`catch`
+- Managing loading states so the UI doesn't feel broken while waiting on data
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
